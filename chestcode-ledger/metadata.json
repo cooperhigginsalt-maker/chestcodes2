@@ -1,0 +1,6 @@
+{
+  "name": "ChestCode Ledger",
+  "description": "8-bit binary chest encoder and Excel spreadsheet generator for 4-section Minecraft bulk storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
